@@ -1,4 +1,4 @@
-# Titulo del proyecto
+# Título del proyecto
 Eduquémonos sobre los residuos
 ## Diagrama de pescado
 
