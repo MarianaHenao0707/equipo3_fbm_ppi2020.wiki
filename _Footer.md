@@ -5,11 +5,7 @@ Eduquémonos sobre los residuos
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/diagrma%20de%20pescado.jpg)
 
 ##  Declaración de la situación
- 
-PROBLEMA: “Las personas de la comuna 5 de Medellín, están sufriendo problemas de contaminación, enfermedades, malos olores y la obstrucción del paso
-CAUSA: Debido a que estas personas no están bien informadas y no tienen el suficiente conocimiento sobre qué es, cómo se 
-clasifican y cómo se separan dichos residuos y desechos
-EFECTO: Por esto se desarrollará una aplicación que contenga la información correspondiente sobre esto y le diga el momento adecuado para sacarlos y cómo deben ser separados, esto se hace con el fin de evitar dichos problemas a la comuna y su ambiente, por esto se podrán poner quejas, sugerencias y reclamos, que serán informados a el representante de la comuna.”
+Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de residuos o desechos, nosaben en que momento y como separarlos al mometos de sacarlos, debido a que estas no están bien informadas y no tienes el suficiente conocimiento sobre qué es, cómo se clasifican y se separan dichos residuos o desechos, los cuales estan causando problemas de contaminación, enfermedades, malos olores y la obstrucción del paso.
 
 ##  Identificación de los interesados
 PERSONA DE LA COMUNIDAD
