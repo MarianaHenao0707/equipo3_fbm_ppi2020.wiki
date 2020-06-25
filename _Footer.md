@@ -60,3 +60,4 @@ Objetivos: Mejorar las acciones de los integrantes de la comuna y lograr las mej
 ##  Validación con usuarios
  ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion%201.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion%202.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion%203.jpg)
