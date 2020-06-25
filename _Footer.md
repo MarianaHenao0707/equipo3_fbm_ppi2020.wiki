@@ -58,42 +58,4 @@ Objetivos: Mejorar las acciones de los integrantes de la comuna y lograr las mej
  Es un programa o sistema para los integrantes de la comuna 5 de Medellín que tiene como consecuencia problemas de contaminación, enfermedades, malos olores y obstrucción del paso, se llama Eduquémonos sobre los residuos y es una aplicación que permitirá mantener informados a los integrantes de la comuna sobre qué son, cómo se clasifican, cómo deben ser separados y momento adecuado de sacar los residuos y desechos, también permitirá hacer quejas, reclamos o sugerencias cuando algún vecino incumpla con esto o no lo haga de manera correcta, a diferencia de sacar todos los residuos y desechos juntos en cualquier momento de día, nuestro producto le ahorrará inconvenientes a los integrantes de dicha comuna.
 
 ##  Validación con usuarios
- 
-Nombre usuario
-Cargo
-Firma
-¿Por qué es importante y útil la idea de proyecto?
-¿Cuál es su público objetivo (a quién le serviría)?
-
-Eliana Ivonne Taborda
-Universitaria
-Porque ayuda a mejorar el medio ambiente y reducir la contaminación de basura de un barrio. 
-Le serviría a las personas del barrio donde se va trabajar el proyecto.
-
-Luz Stella Gutierrez Patiño
-Empleada
-Porque se trata de cuidar el medio ambiente lo que es muy importante para todo el ecosistema. 
-A los habitantes de la comuna 5. 
- 
- 
-Laura Zapata Ruíz.
-Estudiante.
-Es importante porque nos enseña cosas que no sabíamos sobre los residuos y desechos y es útil porque nos ayuda y recuerda que debemos hacer.
-Le serviría a todo el que quiera o necesite utilizarla.
-
-Victor Manuel Betancur Benjumea
-Estudiante universitario
-Es importante porque ayuda a mejorar la calidad y condiciones de vida en un sector además ayuda al planeta combatiendo la contaminación lo cual podría mejorar la calidad del aire que respiramos.
-Le servirá a toda la comunidad ya que mejoraría las condiciones en las que viven las personas y les dará un ambiente más sano y limpio .
-
-Libia del Socorro Patiño G.
-Ama de casa
-Porque es muy importante por que ayuda a cuidar el medio ambiente y a reducir enfermedades, malos olores y plagas. 
-A todos los integrantes de la comuna 5.
- 
- 
- 
-
-
-
-
+ ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion%201.jpg)
