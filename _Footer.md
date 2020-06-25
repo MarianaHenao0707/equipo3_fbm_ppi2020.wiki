@@ -13,6 +13,7 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ### Descripción de cada interesado
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%201.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%202.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descrpcion%203.jpg)
 
 ##  Visión del producto
  Es un programa o sistema para los integrantes de la comuna 5 de Medellín que tiene como consecuencia problemas de contaminación, enfermedades, malos olores y obstrucción del paso, se llama Eduquémonos sobre los residuos y es una aplicación que permitirá mantener informados a los integrantes de la comuna sobre qué son, cómo se clasifican, cómo deben ser separados y momento adecuado de sacar los residuos y desechos, también permitirá hacer quejas, reclamos o sugerencias cuando algún vecino incumpla con esto o no lo haga de manera correcta, a diferencia de sacar todos los residuos y desechos juntos en cualquier momento de día, nuestro producto le ahorrará inconvenientes a los integrantes de dicha comuna.
