@@ -2,7 +2,7 @@
 Eduquémonos sobre los residuos
 
 ## Diagrama de pescado
-![diagrama](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/2ffe41ca-d5f9-4e6e-a2c5-eb5d8e22edf7.jpg)
+
 
 ##  Declaración de la situación
  
