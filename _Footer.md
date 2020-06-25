@@ -10,7 +10,7 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ##  Identificación de los interesados
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/identificacion.jpg)
 
-### Descripción de cada interesado
+### Descripción de cada interesado### 
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%201.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%202.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descrpcion%203.jpg)
