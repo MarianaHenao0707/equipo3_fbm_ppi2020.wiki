@@ -1,4 +1,4 @@
-# Título del proyecto
+### ### # Título del proyecto
 Eduquémonos sobre los residuos
 
 ## Diagrama de pescado
@@ -35,3 +35,6 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 
 ## Mapa historia de usuario
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/mapa1.jpg)
+
+### Cuatros metodología OOUX
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/1.jpg) 
