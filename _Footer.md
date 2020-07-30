@@ -29,3 +29,6 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ### Tablero de la visión
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/tablero%201.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/tablero%202.jpg)
+
+# historia de usuario y criterio de aceptación
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/historia1.jpg)
