@@ -41,3 +41,4 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 
 # Flujo de tareas
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/flujo1.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/flujo2.jpg)
