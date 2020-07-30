@@ -1,16 +1,16 @@
-###  Título del proyecto
+#  Título del proyecto
 Eduquémonos sobre los residuos
 
-## Diagrama de pescado
+# Diagrama de pescado
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/diagrma%20de%20pescado.jpg)
 
-##  Declaración de la situación
+#  Declaración de la situación
 Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de residuos o desechos, nosaben en que momento y como separarlos al mometos de sacarlos, debido a que estas no están bien informadas y no tienes el suficiente conocimiento sobre qué es, cómo se clasifican y se separan dichos residuos o desechos, los cuales estan causando problemas de contaminación, enfermedades, malos olores y la obstrucción del paso.
 
-##  Identificación de los interesados
+#   Identificación de los interesados
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/identificacion.jpg)
 
-### Descripción de cada interesado
+#  Descripción de cada interesado
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%201.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%202.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descrpcion%203.jpg)
@@ -18,15 +18,15 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%205.jpg)
 
 
-##  Visión del producto
+#   Visión del producto
  Es un programa o sistema para los integrantes de la comuna 5 de Medellín que tiene como consecuencia problemas de contaminación, enfermedades, malos olores y obstrucción del paso, se llama Eduquémonos sobre los residuos y es una aplicación que permitirá mantener informados a los integrantes de la comuna sobre qué son, cómo se clasifican, cómo deben ser separados y momento adecuado de sacar los residuos y desechos, también permitirá hacer quejas, reclamos o sugerencias cuando algún vecino incumpla con esto o no lo haga de manera correcta, a diferencia de sacar todos los residuos y desechos juntos en cualquier momento de día, nuestro producto le ahorrará inconvenientes a los integrantes de dicha comuna.
 
 
-### Tablero de la visión
+#  Tablero de la visión
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/tablero%201.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/tablero%202.jpg)
 
-## Validación con usuarios
+#  Validación con usuarios
  ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion%201.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion%202.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion%203.jpg)
@@ -34,10 +34,10 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 # Historia de usuario y criterio de aceptación
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/historia1.jpg)
 
-## Mapa historia de usuario
+#  Mapa historia de usuario
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/mapa1.jpg)
 
-### Cuatros metodología OOUX
+#  Cuatros metodología OOUX
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/1.jpg) 
 
 # Flujo de tareas
