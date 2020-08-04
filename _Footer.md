@@ -27,7 +27,7 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 
 #  Validación con usuarios
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/%7Dvalidaciones.png)
-
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/%7Dvalidaciones%202.png)
 
 # Historia de usuario y criterio de aceptación
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/historia1.jpg)
