@@ -25,7 +25,7 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 #  Tablero de la visión
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Tablero%20vision%20del%20producto.png)
 
-#  Validación con usuarios
+#  Validación con usuarios cuadrante 1
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/%7Dvalidaciones.png)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/%7Dvalidaciones%202.png)
 
@@ -35,7 +35,7 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 #  Mapa historia de usuario
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/mapa1.jpg)
 
-#  Cuatros metodología OOUX
+#  Cuadros metodología OOUX
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/1.jpg) 
 
 # Flujo de tareas
@@ -43,3 +43,5 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/flujo2.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/flujo3.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/flujo4.jpg)
+
+# Validación con usuarios cuadrante 2
