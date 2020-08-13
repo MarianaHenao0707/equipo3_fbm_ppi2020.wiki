@@ -50,3 +50,4 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion3.png)
 
 # Prototipo de mediana fidelidad
+[https://marvelapp.com/prototype/7a17j55](https://marvelapp.com/prototype/7a17j55)
