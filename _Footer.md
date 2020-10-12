@@ -57,6 +57,7 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/pro%205.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/pro%206.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/pro%207.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/pro%208.jpg)
 
 
 # Prototipo de alta fidelidad
