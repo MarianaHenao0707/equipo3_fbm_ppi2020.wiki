@@ -76,3 +76,6 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 
 # Modelo entidad-relacion
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Untitled%20Diagram%20(1).png)
+
+# Servicios de Back-end
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Servicios%201.jpg)
