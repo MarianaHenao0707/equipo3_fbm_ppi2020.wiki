@@ -73,3 +73,6 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 
 # Prototipo de alta fidelidad
 [https://marvelapp.com/prototype/7a17j55/screen/71896450](https://marvelapp.com/prototype/7a17j55/screen/71896450)
+
+# Modelo entidad-relacion
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Untitled%20Diagram%20(1).png)
