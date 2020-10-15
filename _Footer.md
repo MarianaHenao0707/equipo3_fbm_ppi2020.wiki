@@ -33,7 +33,7 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/historias%20listas.jpg)
 
 #  Mapa historia de usuario
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Captura%20mapa.PNG)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/mapa%20listo.PNG)
 
 #  Cuadros metodología OOUX
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/1.jpg) 
