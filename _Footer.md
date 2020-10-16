@@ -2,7 +2,7 @@
 Eduquémonos sobre los residuos
 
 # Diagrama de pescado
-![https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/diagrma%20de%20pescado.jpg](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/diagrma%20de%20pescado.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/diagrma%20de%20pescado.jpg)
 
 #  Declaración de la situación
 Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de residuos o desechos, nosaben en que momento y como separarlos al mometos de sacarlos, debido a que estas no están bien informadas y no tienes el suficiente conocimiento sobre qué es, cómo se clasifican y se separan dichos residuos o desechos, los cuales estan causando problemas de contaminación, enfermedades, malos olores y la obstrucción del paso.
@@ -11,24 +11,22 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/identificacion.jpg)
 
 #  Descripción de cada interesado
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%201.jpg)
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%202.jpg)
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descrpcion%203.jpg)
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%204.jpg)
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%205.jpg)
-
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/descripcion%201.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/descripcion%202.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/descrpcion%203.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/descripcion%204.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/descripcion%205.jpg)
 
 #   Visión del producto
  Es un programa o sistema para los integrantes de la comuna 5 de Medellín que tiene como consecuencia problemas de contaminación, enfermedades, malos olores y obstrucción del paso, se llama Eduquémonos sobre los residuos y es una aplicación que permitirá mantener informados a los integrantes de la comuna sobre qué son, cómo se clasifican, cómo deben ser separados y momento adecuado de sacar los residuos y desechos, también permitirá hacer quejas, reclamos o sugerencias cuando algún vecino incumpla con esto o no lo haga de manera correcta, a diferencia de sacar todos los residuos y desechos juntos en cualquier momento de día, nuestro producto le ahorrará inconvenientes a los integrantes de dicha comuna.
-
 
 #  Tablero de la visión
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/tablero%201.jpg)
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/tablero%202.jpg)
 
 #  Validación con usuarios cuadrante 1
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/%7Dvalidaciones.png)
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/%7Dvalidaciones%202.png)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/%7Dvalidaciones.png)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/%7Dvalidaciones%202.png)
 
 # Historia de usuario y criterio de aceptación
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/historia%20de%20usuario%20final.jpg)
@@ -37,7 +35,7 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/mapa%20de%20ususario%20final.jpg)
 
 #  Cuadros metodología OOUX
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/1.jpg) 
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/1.jpg)
 
 # Flujo de tareas
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/flujo1.jpg)
