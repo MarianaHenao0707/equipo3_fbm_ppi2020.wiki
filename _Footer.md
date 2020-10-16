@@ -8,7 +8,7 @@ Eduquémonos sobre los residuos
 Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de residuos o desechos, nosaben en que momento y como separarlos al mometos de sacarlos, debido a que estas no están bien informadas y no tienes el suficiente conocimiento sobre qué es, cómo se clasifican y se separan dichos residuos o desechos, los cuales estan causando problemas de contaminación, enfermedades, malos olores y la obstrucción del paso.
 
 #   Identificación de los interesados
-https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/identificacion.jpg
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/identificacion.jpg)
 
 #  Descripción de cada interesado
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/descripcion%201.jpg)
