@@ -30,10 +30,10 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/%7Dvalidaciones%202.png)
 
 # Historia de usuario y criterio de aceptación
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/66e7767e0d267743e26d902bcfe8a0e8c5d4fcad/Historias%20de%20usuario%20listas%20corregidas.xlsx)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/historia%20de%20usuario%20final.jpg)
 
 #  Mapa historia de usuario
-
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/mapa%20de%20ususario%20final.jpg)
 
 #  Cuadros metodología OOUX
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/1.jpg) 
