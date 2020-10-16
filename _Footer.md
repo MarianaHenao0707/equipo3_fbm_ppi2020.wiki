@@ -38,15 +38,15 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/1.jpg)
 
 # Flujo de tareas
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/flujo1.jpg)
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/flujo2.jpg)
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/flujo3.jpg)
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/flujo4.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/flujo1.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/flujo2.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/flujo3.jpg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/flujo4.jpg)
 
 # Validación con usuarios cuadrante 2
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion1.png)
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion2.png)
-![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/validacion3.png)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/validacion1.png)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/validacion2.png)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/validacion3.png)
 
 # Prototipo de baja fidelidad
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/pro%20!.jpg)
