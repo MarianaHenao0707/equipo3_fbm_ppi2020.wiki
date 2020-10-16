@@ -2,7 +2,7 @@
 Eduquémonos sobre los residuos
 
 # Diagrama de pescado
-https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/diagrma%20de%20pescado.jpg
+![https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/diagrma%20de%20pescado.jpg](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Imagenes%20cuadrante%201%20y%202/diagrma%20de%20pescado.jpg)
 
 #  Declaración de la situación
 Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de residuos o desechos, nosaben en que momento y como separarlos al mometos de sacarlos, debido a que estas no están bien informadas y no tienes el suficiente conocimiento sobre qué es, cómo se clasifican y se separan dichos residuos o desechos, los cuales estan causando problemas de contaminación, enfermedades, malos olores y la obstrucción del paso.
