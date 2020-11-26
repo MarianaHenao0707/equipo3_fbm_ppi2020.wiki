@@ -86,3 +86,7 @@ Las personas de la comuna 5 de Medellín, no saben diferenciar los tipos de resi
 
 # Modelo logico
 ![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/Modelolog.jpg)
+
+# Validaciones cuadrante 3
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/valid3.jpeg)
+![](https://github.com/MarianaHenao0707/equipo3_fbm_ppi2020/blob/master/valida3.jpeg)
